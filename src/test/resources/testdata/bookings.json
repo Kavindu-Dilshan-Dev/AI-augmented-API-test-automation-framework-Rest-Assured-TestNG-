@@ -1,0 +1,26 @@
+[
+  {
+    "firstname": "Alice",
+    "lastname": "Walker",
+    "totalprice": 250,
+    "depositpaid": true,
+    "bookingdates": { "checkin": "2025-07-01", "checkout": "2025-07-05" },
+    "additionalneeds": "Breakfast"
+  },
+  {
+    "firstname": "Bob",
+    "lastname": "Stone",
+    "totalprice": 0,
+    "depositpaid": false,
+    "bookingdates": { "checkin": "2025-08-10", "checkout": "2025-08-12" },
+    "additionalneeds": "None"
+  },
+  {
+    "firstname": "Çağla",
+    "lastname": "Yılmaz",
+    "totalprice": 9999,
+    "depositpaid": true,
+    "bookingdates": { "checkin": "2025-12-24", "checkout": "2025-12-26" },
+    "additionalneeds": "Late checkout"
+  }
+]

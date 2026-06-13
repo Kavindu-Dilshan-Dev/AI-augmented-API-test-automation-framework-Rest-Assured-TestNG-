@@ -1,0 +1,28 @@
+# Maven build output (includes generated reports & logs)
+target/
+
+# Logs
+*.log
+logs/
+
+# IDE - IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# IDE - Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IDE - VS Code (keep shared .vscode settings out by default)
+.vscode/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Maven wrapper jar (optional; uncomment if not committing it)
+# .mvn/wrapper/maven-wrapper.jar

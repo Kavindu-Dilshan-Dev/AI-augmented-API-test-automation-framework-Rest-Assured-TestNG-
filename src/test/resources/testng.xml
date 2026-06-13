@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+  Suite runs test CLASSES in parallel (3 workers). Methods inside a class run sequentially on
+  one thread, which keeps the per-thread HTTP evidence buffer and per-class token clean.
+  Override the worker count from Maven with -Dthreads=N (wired via surefire) or edit thread-count.
+-->
+<suite name="Epic Lanka API Automation Suite" parallel="classes" thread-count="3" verbose="1">
+
+    <listeners>
+        <listener class-name="net.epiclanka.apiautomation.reporting.TestListener"/>
+        <listener class-name="net.epiclanka.apiautomation.listeners.RetryTransformer"/>
+    </listeners>
+
+    <test name="restful-booker API tests">
+        <classes>
+            <class name="net.epiclanka.apiautomation.tests.PingTests"/>
+            <class name="net.epiclanka.apiautomation.tests.AuthTests"/>
+            <class name="net.epiclanka.apiautomation.tests.BookingCrudTests"/>
+            <class name="net.epiclanka.apiautomation.tests.BookingNegativeTests"/>
+            <class name="net.epiclanka.apiautomation.tests.BookingSchemaTests"/>
+            <class name="net.epiclanka.apiautomation.tests.BookingDataDrivenTests"/>
+        </classes>
+    </test>
+
+</suite>
